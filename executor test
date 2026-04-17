@@ -1,0 +1,25 @@
+-- Create the Main GUI
+local ScreenGui = Instance.new("ScreenGui")
+local MainFrame = Instance.new("Frame")
+local Title = Instance.new("TextLabel")
+
+-- Parent it to the Player's GUI
+-- Note: Use 'CoreGui' if your executor supports it, otherwise use 'PlayerGui'
+ScreenGui.Parent = game:GetService("CoreGui") 
+
+-- Main Frame Settings
+MainFrame.Name = "MyCustomInterface"
+MainFrame.Size = UDim2.new(0, 200, 0, 150)
+MainFrame.Position = UDim2.new(0.5, -100, 0.5, -75)
+MainFrame.BackgroundColor3 = Color3.fromRGB(45, 45, 45)
+MainFrame.BorderSizePixel = 0
+MainFrame.Active = true
+MainFrame.Draggable = true -- Makes it movable
+MainFrame.Parent = ScreenGui
+
+-- Title Settings
+Title.Size = UDim2.new(1, 0, 0, 30)
+Title.Text = "My Mod Menu"
+Title.TextColor3 = Color3.fromRGB(255, 255, 255)
+Title.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+Title.Parent = MainFrame
